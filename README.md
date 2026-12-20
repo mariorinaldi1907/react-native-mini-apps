@@ -43,4 +43,4 @@ All apps use Expo SDK 54.
 
 ## Background
 
-Built for the Mobile Development module of my BSc Computer Science (University of London). After submission I fixed a crash in the food app (a misspelled image path), decimal input and division by zero in the calculator, and made tic-tac-toe playable (the original only showed a fixed board).
+Built for the Mobile Development module of my BSc Computer Science. After submission I fixed a crash in the food app (a misspelled image path), decimal input and division by zero in the calculator, and made tic-tac-toe playable (the original only showed a fixed board).
