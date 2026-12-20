@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Name Badge",
+    "slug": "name-badge",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ]
+  }
+}
